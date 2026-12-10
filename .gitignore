@@ -1,10 +1,4 @@
-# chave da API nunca vai para o repositório
+# a chave da API nunca vai para o repositório
 openaikey.txt
-
-# só as pastas MVP e Apresentacao entram no repositório
-/*
-!/.gitignore
-!/Apresentacao/
-!/Projeto/
-/Projeto/*
-!/Projeto/MVP/
+*.key
+.env

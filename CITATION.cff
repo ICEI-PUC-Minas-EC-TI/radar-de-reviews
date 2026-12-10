@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite this software using these metadata.
+title: "Radar de Avaliações - Análise de feedback de jogadores com IA em texto, voz e imagem"
+abstract: "Aplicação web que ajuda pequenos estúdios de jogos a analisar o feedback dos jogadores. Usa três serviços de IA da OpenAI: whisper-1 transcreve áudios, gpt-4o-mini classifica avaliações por sentimento e tema e gpt-4o-mini com visão descreve bugs em prints. Remove dados pessoais antes do envio, mostra a confiança de cada resultado e exige revisão humana. Feito em HTML, CSS e JavaScript."
+authors:
+  - family-names: Peixoto
+    given-names: Enzo Ferreira
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Almeida
+    given-names: Sandro Jerônimo de
+keywords:
+  - inteligência artificial
+  - análise de feedback
+  - jogos
+  - OpenAI
+repository-code: https://github.com/ICEI-PUC-Minas-EC-TI/radar-de-reviews
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-09
